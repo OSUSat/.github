@@ -7,6 +7,7 @@ This organization is the home of all OSUSat hardware, software, libraries, and t
 - [messaging](https://github.com/OSUSat/messaging): this repository is our messaging library for inter-subsystem communication and transmission to the ground. It exposes packet codecs & general enums/structures for use in applications that communicate with the system
 - [core](https://github.com/OSUSat/core): this repository contains all of the basic primitives used in our embedded firmware. Things like ring buffers & event buses.
 - [osusat.github.io](https://github.com/OSUSat/osusat.github.io): this repository contains the wiki website
+- [knowledgebase](https://github.com/OSUSat/knowledgebase): this repository contains the full automated knowledgebase website
 
 # Ongoing Projects
 
